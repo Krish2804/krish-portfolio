@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Krishkumar Patel | Cybersecurity & Web Dev</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='10' y='70' font-size='70'%3E%3E%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <canvas id="code-rain"></canvas>
+
+  <div class="page-grid">
+    <!-- SIDE NAV -->
+    <aside class="sidebar">
+      <div class="logo-block">
+        <div class="logo-circle"></div>
+        <div class="logo-text">
+          <span class="muted">user@portfolio</span>
+          <span class="strong">krish:~$</span>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-link active" data-target="hero">> _home</button>
+        <button class="nav-link" data-target="about">> _about</button>
+        <button class="nav-link" data-target="skills">> _skills</button>
+        <button class="nav-link" data-target="projects">> _projects</button>
+        <button class="nav-link" data-target="experience">> _experience</button>
+        <button class="nav-link" data-target="education">> _education</button>
+        <button class="nav-link" data-target="certs">> _certs</button>
+        <button class="nav-link" data-target="contact">> _contact</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p class="muted">mode: <span id="mode-indicator">hacker</span></p>
+        <label class="toggle">
+          <input type="checkbox" id="noise-toggle" checked>
+          <span class="toggle-slider"></span>
+          <span class="toggle-label">CRT noise</span>
+        </label>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+      <!-- HERO / TERMINAL -->
+      <section id="hero" class="section hero-section">
+        <div class="terminal">
+          <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot amber"></span>
+            <span class="dot green"></span>
+            <span class="term-title">/dev/krish_portfolio</span>
+          </div>
+          <div class="terminal-body">
+            <p class="term-line">$ whoami</p>
+            <p class="term-line highlight">krishkumar_patel</p>
+
+            <p class="term-line">$ role --primary</p>
+            <p class="term-line typewriter" id="typewriter"></p>
+
+            <p class="term-line">$ location</p>
+            <p class="term-line">London, United Kingdom</p>
+
+            <p class="term-line">$ status</p>
+            <p class="term-line status-line">
+              <span class="status-dot"></span>
+              <span>Open to roles in cybersecurity engineering, web security & secure app development</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section">
+        <h2 class="section-title">~/about_me</h2>
+        <div class="card">
+          <p>
+            Cybersecurity and Web Development professional with hands-on experience in vulnerability
+            assessment, OWASP Top 10 testing, network monitoring, firewall configuration, and secure
+            front-end development.
+          </p>
+          <p>
+            I build security-focused tools and applications: ML-based anomaly detection, hybrid encryption
+            systems, vulnerability scanners, secure dashboards, and web apps hardened against common attacks.
+            I’ve worked as both a Cyber Security Intern and Web Development Intern, improving API security,
+            UI/UX performance, and threat detection workflows while studying for a Master’s in Cyber Security.
+          </p>
+        </div>
+
+        <div class="grid two-col about-grid">
+          <div class="card mini">
+            <h3 class="card-title">current_focus</h3>
+            <ul class="tag-list">
+              <li>Cybersecurity Engineering</li>
+              <li>Web App Security</li>
+              <li>Secure Front-End</li>
+              <li>Network & Anomaly Detection</li>
+            </ul>
+          </div>
+          <div class="card mini">
+            <h3 class="card-title">interests</h3>
+            <ul class="tag-list">
+              <li>Ethical Hacking</li>
+              <li>Cryptography (AES, RSA, PQC)</li>
+              <li>Network Security</li>
+              <li>Robotics & ROS</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section">
+        <h2 class="section-title">~/skillset</h2>
+        <div class="grid three-col">
+          <div class="card mini">
+            <h3 class="card-title">languages & frameworks</h3>
+            <ul class="code-list">
+              <li>C, C++, Java, Python, JavaScript</li>
+              <li>HTML5, CSS3</li>
+              <li>React.js, Angular, MERN</li>
+              <li>Material-UI, Bootstrap, Chakra-UI</li>
+            </ul>
+          </div>
+          <div class="card mini">
+            <h3 class="card-title">security</h3>
+            <ul class="code-list">
+              <li>Vulnerability Assessment</li>
+              <li>Web App Security (OWASP Top 10)</li>
+              <li>Network Analysis: Nmap, Wireshark</li>
+              <li>Firewall Rules, Log Analysis, Pentesting (DVWA)</li>
+            </ul>
+          </div>
+          <div class="card mini">
+            <h3 class="card-title">crypto & tools</h3>
+            <ul class="code-list">
+              <li>AES, RSA</li>
+              <li>Kyber KEM, Dilithium Signatures</li>
+              <li>Git, GitHub, MySQL</li>
+              <li>ROS, Simulation, Streamlit</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section">
+        <h2 class="section-title">~/projects</h2>
+        <div class="grid two-col">
+          <article class="card project-card">
+            <h3 class="card-title">Real-time Cryptocurrency React App</h3>
+            <p class="project-meta">// React.js · Secure API · Real-time Data</p>
+            <p>
+              React-based dashboard displaying real-time cryptocurrency data with secure API handling and
+              optimized state management. Focused on protecting API keys and preventing common client-side
+              security issues.
+            </p>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title">Shipping Site (Order & Feedback Portal)</h3>
+            <p class="project-meta">// Secure Forms · UX · Validation</p>
+            <p>
+              Built a secure customer order and feedback portal that reduced order processing time by 15%.
+              Implemented strong client-side validation and input sanitization to minimize attack surface.
+            </p>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title">Network Behavior Analytics</h3>
+            <p class="project-meta">// Python · ML · Isolation Forest</p>
+            <p>
+              ML-based anomaly detection system using Isolation Forest to flag abnormal enterprise network
+              traffic patterns and support early threat detection.
+            </p>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title">Vulnerability Scanner (Python + Nmap)</h3>
+            <p class="project-meta">// Python · Nmap · Automation</p>
+            <p>
+              Automated host/network scanning and report generation by integrating Python with Nmap. Outputs
+              actionable security insights for faster triage.
+            </p>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title">HybridSecureShare</h3>
+            <p class="project-meta">// Kyber KEM · AES · Dilithium</p>
+            <p>
+              Post-quantum ready encryption tool combining Kyber KEM, AES, and Dilithium signatures to ensure
+              confidentiality and authenticity for file transfers.
+            </p>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title">Password Strength Analyzer (Web App)</h3>
+            <p class="project-meta">// Web · Security UX</p>
+            <p>
+              Web-based tool that scores password entropy and gives practical improvement tips to help users
+              adopt stronger authentication practices.
+            </p>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title">Firewall Rule Manager</h3>
+            <p class="project-meta">// CLI + Streamlit · Simulations</p>
+            <p>
+              Tool for creating, validating, and simulating firewall rules, helping users understand rule
+              precedence and expected traffic behaviour.
+            </p>
+          </article>
+
+          <article class="card project-card">
+            <h3 class="card-title">Secure Chat App</h3>
+            <p class="project-meta">// AES + RSA · E2E Encryption</p>
+            <p>
+              End-to-end encrypted chat system using RSA for key exchange and AES for message encryption, with
+              a focus on confidentiality and integrity.
+            </p>
+          </article>
+        </div>
+
+        <div class="card mini project-footer">
+          <p>
+            More code & experiments:
+            <a href="https://github.com/Krish2804" target="_blank" rel="noreferrer">github.com/Krish2804</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience" class="section">
+        <h2 class="section-title">~/experience</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-badge"></div>
+            <div class="timeline-content card mini">
+              <h3 class="card-title">Care Assistant — De Vere Care Partnership</h3>
+              <p class="timeline-meta">Dec 2024 – Present · London, UK</p>
+              <p>
+                Provide compassionate, person-centred care to residents and patients, supporting daily living,
+                independence and wellbeing. Strong focus on empathy, communication and reliability.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge"></div>
+            <div class="timeline-content card mini">
+              <h3 class="card-title">Web Development Intern — Tech Elecon Pvt. Ltd.</h3>
+              <p class="timeline-meta">Dec 2023 – May 2024 · Anand, India</p>
+              <ul class="code-list">
+                <li>Built responsive UIs using React.js, Material-UI and JavaScript.</li>
+                <li>Enhanced API security in a real-time cryptocurrency dashboard.</li>
+                <li>Improved UI/UX performance and reduced loading times.</li>
+                <li>Developed a secure customer order and feedback portal.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge"></div>
+            <div class="timeline-content card mini">
+              <h3 class="card-title">Cyber Security Intern — LearnSmasher</h3>
+              <p class="timeline-meta">Apr 2023 – May 2023</p>
+              <ul class="code-list">
+                <li>Performed vulnerability assessments using Nmap, Wireshark and Python scripts.</li>
+                <li>Conducted OWASP Top 10 penetration tests and mitigation reporting.</li>
+                <li>Built an ML-based anomaly detection script with Isolation Forest.</li>
+                <li>Assisted in firewall rule configuration and log monitoring.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge"></div>
+            <div class="timeline-content card mini">
+              <h3 class="card-title">Front-End Development Trainee — TatvaSoft</h3>
+              <p class="timeline-meta">May 2023 – June 2023</p>
+              <ul class="code-list">
+                <li>Developed UI components using HTML5, CSS3, Bootstrap and Chakra-UI.</li>
+                <li>Implemented secure authentication and accessibility enhancements.</li>
+                <li>Participated in frontend code reviews and performance optimization.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education" class="section">
+        <h2 class="section-title">~/education</h2>
+        <div class="grid two-col">
+          <div class="card mini">
+            <h3 class="card-title">Masters in Cyber Security</h3>
+            <p class="timeline-meta">Ravensbourne University, London · Sep 2024 – Sep 2025</p>
+            <p>Marks: 74.11</p>
+          </div>
+          <div class="card mini">
+            <h3 class="card-title">B.E. Computer Engineering</h3>
+            <p class="timeline-meta">A.D. Patel Institute of Technology · 2020 – 2024</p>
+            <p>CGPA: 8.04 / 10</p>
+          </div>
+          <div class="card mini">
+            <h3 class="card-title">Minor Degree in Robotics</h3>
+            <p class="timeline-meta">A.D. Patel Institute of Technology · 2021 – 2023</p>
+            <p>CGPA: 7.56 / 10</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section id="certs" class="section">
+        <h2 class="section-title">~/certifications</h2>
+        <div class="card mini">
+          <ul class="code-list">
+            <li>Cisco: Introduction to Cybersecurity</li>
+            <li>Cisco: Cyber Threat Management</li>
+            <li>Introduction to Big Data with Spark and Hadoop</li>
+            <li>AWS Cloud Technical Essentials</li>
+            <li>TCP/IP and Advanced Topics</li>
+            <li>CompTIA 220-1201 Exam Ready</li>
+            <li>CompTIA 220-1202 Exam Ready</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section">
+        <h2 class="section-title">~/contact</h2>
+        <div class="card">
+          <p class="muted">// Minimal footprint, maximum signal. Reach out:</p>
+          <div class="contact-grid">
+            <div>
+              <p><span class="label">email:</span> <a href="mailto:patelkrish2804@gmail.com">patelkrish2804@gmail.com</a></p>
+              <p><span class="label">location:</span> London, UK</p>
+            </div>
+            <div>
+              <p>
+                <span class="label">linkedin:</span>
+                <a href="https://www.linkedin.com/in/krish-patel-089a24274" target="_blank" rel="noreferrer">
+                  linkedin.com/in/krish-patel-089a24274
+                </a>
+              </p>
+              <p>
+                <span class="label">github:</span>
+                <a href="https://github.com/Krish2804" target="_blank" rel="noreferrer">
+                  github.com/Krish2804
+                </a>
+              </p>
+            </div>
+          </div>
+          <p class="muted small">
+            $ echo "available for internships, project-based roles & security-focused dev work"
+          </p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>© <span id="year"></span> krishkumar_patel</span>
+        <span class="muted">crafted in HTML / CSS / JS · hacker mode</span>
+      </footer>
+    </main>
+  </div>
+
+  <div id="screen-noise"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
